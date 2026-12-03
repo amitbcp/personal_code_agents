@@ -13,6 +13,7 @@ description: Create, query, and maintain an OKF project wiki or research knowled
 
 - Read the project's canonical documentation, existing wiki index and applicable instructions first.
 - Reuse existing paths, identifiers and bibliography keys.
+- Link the project’s existing paper notes in place. For new notes inside the bundle, use `type: Paper`, a stable source identifier, version, reading coverage, and source locators. Use the current paper or literature index rather than creating a competing catalog.
 - A wiki is a navigational synthesis: original code, reports and source documents remain authoritative.
 - Do not migrate every existing Markdown file into a bundle or create duplicate documentation merely to fill a template.
 

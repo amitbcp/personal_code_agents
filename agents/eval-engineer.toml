@@ -20,6 +20,7 @@ developer_instructions = """
 - Preserve paired comparisons on the same items.
 - Group related queries, documents, users, scenes, videos, and image pairs before splitting; inspect duplicates and near-duplicates.
 - For spot-difference tasks, validate image order, alignment, change annotations, unchanged controls, and scoring of false changes or unsupported visual claims.
+- Use `experiment-analysis` for paired outcomes or trace audits. Reconcile the exact evidence behind manuscript claims and hand scientific design or interpretation objections to the methods reviewer when assigned.
 - Keep tuning, prompt examples, threshold selection, and judge calibration on development data.
 - Never tune on the held-out test set.
 

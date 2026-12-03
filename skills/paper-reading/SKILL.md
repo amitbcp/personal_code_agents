@@ -13,6 +13,7 @@ description: Teach or critically read an AI research paper, explain its equation
 - Load the actual paper and identify its version.
 - Use supplements or code when the question depends on them.
 - State what was accessible and read.
+- In team research, a selected or assigned paper needs a complete reading before you mark it reviewed. Include visual evidence and appendices in the paper. Keep targeted explanations within the requested scope and label what you covered.
 - An abstract supports an overview, not claims about unseen proofs, experiments or implementation.
 - Preserve the user's notation where possible and map any renamed symbols explicitly.
 
@@ -33,6 +34,7 @@ description: Teach or critically read an AI research paper, explain its equation
 - Check whether the evidence supports the stated claim under its assumptions.
 - Consider split leakage, selection, dependence, missing controls, judge validity and alternative explanations when relevant.
 - Tie criticism to a source location and consequence; no quota of weaknesses or mandatory rejection verdict.
+- Label whether a limitation is stated by the authors or inferred from the design. Name the sections checked when reporting that evidence was absent.
 - Distinguish missing reporting from demonstrated implementation errors.
 - Proposed experiments remain proposals.
 
@@ -50,6 +52,7 @@ description: Teach or critically read an AI research paper, explain its equation
 - Useful notes include the paper/version, key idea in the reader's terms, prerequisites, one worked mechanism, evidence and limits, unresolved questions, and a next learning step.
 - Preserve the user's own annotations separately from generated explanations.
 - Store notes only in the requested or established project/personal location.
+- For a project paper reading, reuse one bullet-based record per paper. Include its pitch, contributions, method, comparisons, results, limitations, relevance, version, and precise evidence locations. Link it from the existing index and preserve version differences.
 - Scheduling reminders or maintaining a learning profile requires a corresponding request.
 
 ## Design provenance

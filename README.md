@@ -1,6 +1,6 @@
 # Personal Code Agents
 
-A small, traceable Codex library for retrieval, model evaluation, multimodal research, data pipelines and scientific writing: **five agents and seventeen skills**.
+A small, traceable Codex library for retrieval, model evaluation, multimodal research, data pipelines and scientific writing: **six agents and twenty skills**.
 
 ## What to use
 
@@ -8,6 +8,10 @@ A small, traceable Codex library for retrieval, model evaluation, multimodal res
 |---|---|
 | reviewer | Correctness/regression review, reproductions and scoped fixes |
 | scientific-literature-researcher | Primary-source research and durable literature artifacts |
+| research-methods-reviewer | Independent scientific design, inference, and claim review |
+| deep-research-review | Opt-in deep research, evidence verification, and novelty review |
+| study-submission-readiness | Opt-in study design, submission, revision, and rebuttal review |
+| experiment-analysis | Paired outcomes, measurement validity, and evidence-linked error analysis |
 | eval-engineer | Design, implement, run and interpret research evaluations |
 | data-engineer | Scoped ingestion/transformation work, replay behavior and data contracts |
 | performance-engineer | Profile, optimize and verify performance and resource use |
@@ -21,9 +25,11 @@ A small, traceable Codex library for retrieval, model evaluation, multimodal res
 | ml-paper-writing | Evidence-linked manuscripts, verified citations and venue-aware preparation |
 | jupyter-notebook | Reproducible notebook scaffolds that write into the working project |
 
-All five custom agents use `sandbox_mode = "workspace-write"`. Agents define responsibilities and task scope; they can write artifacts, implement assigned changes and run relevant checks without routine confirmation. They preserve an explicit planning-only or review-only request. Actual writes remain subject to the active host/profile permissions.
+All six custom agents use `sandbox_mode = "workspace-write"`. Agents define responsibilities and task scope; they can write artifacts, implement assigned changes and run relevant checks without routine confirmation. They preserve an explicit planning-only or review-only request. Actual writes remain subject to the active host/profile permissions.
 
 Agents define responsibilities and execution boundaries. Skills supply procedures. Keep existing project guidance, CBM exploration agents and ordinary Codex workers; there is no requirement to invoke every component for every task.
+
+See [team research workflows](docs/team-research-workflows.md) for explicit invocation and the pinned upstream screening reference. The two opt-in skills work alongside the existing library.
 
 See the [research workflow guide](review/research-workflow.md) for literature → experiments → paper preparation and the expanded company/author review. The three added research-note skills are original procedures; the earlier imported baseline remains unchanged in history.
 
@@ -51,7 +57,7 @@ See [current design and upstream differences](review/current-design.md) for the 
 
 ## Prepare another laptop
 
-Follow [docs/team-laptop-setup.md](docs/team-laptop-setup.md) for the correct branch, seventeen skills, five specialist agents, three [guidance files](guidance/README.md), adapted global/project instructions, helper dependencies, [optional CBM integration](integrations/codebase-memory/README.md), plugin installation and target-machine verification. The knowledge-map skill includes its full OKF and project-setup references. [Plugin inventory](docs/plugin-inventory.json) records public bundled/runtime IDs explicitly enabled in the source config; it does not bundle their runtimes or transfer account access.
+Follow [docs/team-laptop-setup.md](docs/team-laptop-setup.md) for the reviewed revision, twenty skills, six specialist agents, three [guidance files](guidance/README.md), adapted global/project instructions, helper dependencies, [optional CBM integration](integrations/codebase-memory/README.md), plugin installation and target-machine verification. The knowledge-map skill includes its full OKF and project-setup references. [Plugin inventory](docs/plugin-inventory.json) records public bundled/runtime IDs explicitly enabled in the source config; it does not bundle their runtimes or transfer account access.
 
 ## Project instructions and deployment alignment
 
@@ -76,7 +82,7 @@ The first commit, [fcf3ff0](https://github.com/amitbcp/personal_code_agents/comm
 - [review/README.md](review/README.md): coverage, decisions, exclusions and limitations.
 - `licenses/`: original license texts; package-specific notices remain in place.
 
-No Astra-specific performance advantage is claimed. Agent settings follow the owner's Astra/low starting policy; measure on representative tasks before changing models or reasoning. The catalogs supply procedures, not trained specialist models.
+No Astra-specific performance advantage is claimed. The five existing profiles retain their Astra/low starting settings. The methods reviewer defaults to Luna Max. Verify the effective host configuration and measure on representative tasks before changing model settings. The catalogs supply procedures, not trained specialist models.
 
 ## Use and deployment
 

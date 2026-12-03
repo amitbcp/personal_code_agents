@@ -1,0 +1,4 @@
+interface:
+  display_name: "Experiment Analysis"
+  short_description: "Analyze retrieval and agent experiments"
+  default_prompt: "Use $experiment-analysis to interpret this experiment and its evidence."

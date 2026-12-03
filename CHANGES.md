@@ -79,3 +79,11 @@ Added eight source-attributed Codex skills, with pinned upstream baselines and p
 - Add exact copies of the active Karpathy-inspired coding, research-engineering and scale/concurrency guidance; distinguish them from discoverable skills. The seventeen existing skills already include the complete research-knowledge-map/OKF references.
 - Preserve the optional local CBM skill and three read-only graph-agent configuration snapshots separately from the primary seventeen-skill/five-agent library; retain the upstream MIT notice, disclose the older skill tool-list summary and require actual native installation/path adaptation.
 - Add target-laptop preparation and verification instructions plus a reference inventory of public OpenAI bundled/runtime plugin IDs explicitly enabled in the source config. Plugin caches, binaries, credentials, private organization registrations and graph databases are not distributed.
+
+## Team research workflows (2026-12-03)
+
+- Add explicit-only `deep-research-review` and `study-submission-readiness` skills and a native `research-methods-reviewer` profile.
+- Extend the existing research, paper, and wiki guidance with source verification, full-paper notes, and revision checks. Include the existing experiment-analysis skill with portable access guidance.
+- Reference the intact upstream ARS screening workflow at a fixed revision. See the [team workflow guide](docs/team-research-workflows.md) and [adoption review](review/2026-12-03-ars-research-workflows.md).
+
+The six-workflow audit extends that update with search calibration, versioned research handoffs, citation and review safeguards, and explicit distinctions between static evidence checks, rescoring, and reruns. The [adoption review](review/2026-12-03-ars-research-workflows.md) records Codex and Claude source coverage and the remaining boundaries.
