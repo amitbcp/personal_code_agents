@@ -1,0 +1,7 @@
+interface:
+  display_name: "Deep Research and Novelty Review"
+  short_description: "Verify key claims in a bounded research review"
+  default_prompt: "Use $deep-research-review to assess this proposed contribution against the closest published work."
+
+policy:
+  allow_implicit_invocation: false

@@ -16,11 +16,13 @@ description: Build or update a traceable research literature survey, related-wor
 - Do not label a convenience search systematic.
 
 - Record actual queries, source/API, date, filters, pagination or result caps, and inaccessible sources.
-- Preserve screening decisions with reasons.
+- Where there is a screening record, keep unresolved eligibility separate from exclusions. Log the criterion and stage for exclusions and recheck consequential near misses against the available primary text. Retain amendments that change eligibility and identify the affected records.
 - A timeout or empty API response is not evidence that no papers exist.
 - Expand terminology with aliases, older names, adjacent methods, and contrary results.
 - Use backward/forward citation searches around relevant seed papers; record this separately from database queries.
 - Stop according to the requested scope and disclose residual gaps rather than claiming exhaustiveness.
+- For a consequential survey, search from distinct angles such as task, mechanism, and evaluation. Check coverage across methods, datasets, and adjacent research communities.
+- Have a separate reader challenge the handful of sources or omissions that could change a central claim. Use `$deep-research-review` when the user wants that explicit workflow.
 
 - Resolve paper identity using verified DOI, arXiv ID/version, proceedings record, or another stable identifier.
 - Link preprint and published versions without counting them as independent studies; preserve substantive version differences.
@@ -35,6 +37,8 @@ For each included study, capture only fields relevant to the question:
 |---|---|---|---|---|---|---|
 
 - Read the sections, tables, supplements or code necessary for each claim.
+- For team research, read each selected or assigned primary paper end to end before counting it as reviewed. Include figures, tables, captions and in-paper appendices. Read separate supplements and inspect artifacts where claims depend on them.
+- Record incomplete access and keep related claims provisional. Save one concise, versioned note per fully read study in the project’s existing paper collection.
 - Attach an exact source location to extracted facts.
 - Separate authors' claims, observed results, your interpretation, and untested hypotheses.
 - Verify a citation's identity and its support for the specific statement independently.

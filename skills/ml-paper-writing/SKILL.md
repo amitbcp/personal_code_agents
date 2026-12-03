@@ -50,6 +50,7 @@ description: Draft, revise, and review ML/IR and multimodal research manuscripts
 - Explain the problem, closest prior work, method, evidence, and limits in an order suited to the venue and existing draft.
 - Do not force a fixed paragraph count or page allocation.
 
+- Use [story-evidence-review.md](references/story-evidence-review.md) for reverse outlining, story-to-result alignment and evidence-anchored review.
 - Use [writing-guide.md](references/writing-guide.md) for a substantial drafting or revision pass.
 - Preserve technical meaning and uncertainty while improving clarity.
 - Describe incremental work honestly; do not disguise extensions as wholly new methods.
@@ -61,6 +62,9 @@ description: Draft, revise, and review ML/IR and multimodal research manuscripts
 - For a rebuttal, address each substantive concern with evidence and an exact manuscript location or concrete revision.
 - Distinguish completed changes from proposed experiments.
 - Do not promise unperformed work or imply submission/publication authorization.
+- For a substantial revision, check changes to numbers, units, denominators, citations, and claim strength against the source evidence.
+- For an audit of an existing rebuttal, map each concern to its answer, evidence, and exact revised location. Check the revised manuscript against the original concern before relying on the response letter.
+- Use `$study-submission-readiness` when the user wants an explicit design, evidence, revision, or venue readiness review.
 
 ## Venue and final checks
 
