@@ -25,6 +25,7 @@ metadata:
 3. **Generate plausible rivals.** Include a substantive mechanism, leakage or contamination, changed preprocessing/candidate coverage, measurement or judge bias, and seed/query variation where relevant.
    - Do not force a fixed number.
    - Rank proposed tests by information gained and cost when useful; a priority is not proof that a hypothesis is true.
+   - For a high-impact design choice, have an independent reader identify the strongest rival and the closest existing result. Translate supported objections into a control or a differentiated prediction.
 4. **Choose a discriminating test.** For each candidate, specify predicted result, rival prediction, result that would challenge it, assumptions, controls and indeterminate outcomes.
    - For example: a reranker’s gain might reflect more candidates rather than better ordering; hold candidate lists fixed and compare paired query outcomes.
 5. **Freeze the analysis before target outcomes.** Choose experimental unit, paired comparisons where appropriate, seeds/resampling, effect size and uncertainty, multiplicity, exclusions and stopping rule.

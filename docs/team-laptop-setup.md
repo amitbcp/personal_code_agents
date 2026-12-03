@@ -5,13 +5,14 @@ This repository contains the reusable instruction library and its supporting gui
 ## 1. Get the correct branch
 
 ```bash
-git clone --branch codex/research-helper-refresh-20261002 https://github.com/amitbcp/personal_code_agents.git
+git clone https://github.com/amitbcp/personal_code_agents.git
 cd personal_code_agents
+git switch --detach REVIEWED_COMMIT
 python3 scripts/validate.py
 python3 -m unittest discover -s tests -v
 ```
 
-Use Python 3.11+ for the repository checks. This branch contains additions not yet merged into `main`; cloning `main` does not reproduce this library. Record the actual commit selected for the teammate's installation. Install a supported Codex desktop/CLI version and sign in with the teammate's own account first.
+Use Python 3.11+ for the repository checks. Replace `REVIEWED_COMMIT` with the specific revision approved for the teammate. Draft PR branches may contain additions not yet merged into `main`. Record the revision used for the installation. Install a supported Codex desktop/CLI version and sign in with the teammate's own account first.
 
 ## 2. Install the reusable files
 
@@ -19,15 +20,15 @@ Inspect existing discovery paths and same-named components before copying. Back 
 
 | Repository source | Target | Purpose |
 | --- | --- | --- |
-| Seventeen directories under `skills/` | Personal `~/.agents/skills/`, or the verified discovery location of an existing/custom profile | Research, engineering, figures, UI and OKF workflows |
-| Five TOML files under `agents/` | Effective profile's `agents/`, normally `~/.codex/agents/` | Five configured Astra/low, workspace-write specialists |
+| Twenty directories under `skills/` | Personal `~/.agents/skills/`, or the verified discovery location of an existing/custom profile | Research, engineering, figures, UI and OKF workflows |
+| Six TOML files under `agents/` | Effective profile's `agents/`, normally `~/.codex/agents/` | Five existing Astra/low profiles and the Luna Max methods reviewer |
 | Three Markdown files under `guidance/` | Effective profile's `guidance/`, normally `~/.codex/guidance/` | Karpathy-inspired coding, research engineering and scale/concurrency |
 | Chosen snapshot under `instructions/global/` | Effective profile's `AGENTS.md`, normally `~/.codex/AGENTS.md`, after adaptation | Personal defaults and on-demand guidance/skill routing |
 | `templates/project-AGENTS.example.md` or a relevant actual project snapshot | Existing project-root `AGENTS.md`, merged/adapted | Project sources, task contracts, wiki upkeep and ownership |
 
 The source installations use `~/.codex/skills`; current official guidance lists `~/.agents/skills` for personal skills. Confirm what the teammate's actual profile scans, rather than blindly installing into both. Custom `CODEX_HOME`, remote profiles and older clients can differ. The captured global guides contain the operator's machine paths and project assumptions: update their path references, permission expectations, guidance routes and model availability before activating them. Do not replace the teammate's existing instructions wholesale.
 
-The global AGENTS guide should route non-trivial implementation/review to `karpathy-coding-principles.md`, experiments/evaluations/reports to `research-engineering-practices.md`, and scale-sensitive pipelines to `scale-and-concurrency.md`. Those are guidance files read under the global rule, not additional slash-command skills. Keep the existing seventeen-skill map and project-specific routes where appropriate.
+The global AGENTS guide should route non-trivial implementation/review to `karpathy-coding-principles.md`, experiments/evaluations/reports to `research-engineering-practices.md`, and scale-sensitive pipelines to `scale-and-concurrency.md`. Those are guidance files read under the global rule, not additional slash-command skills. Keep project-specific routes where appropriate. See [team research workflows](team-research-workflows.md) for explicit invocation of the two opt-in skills and the separate upstream screening reference.
 
 ## 3. OKF/research knowledge map
 
@@ -58,7 +59,7 @@ Start a fresh chat after plugin installation. Official references: [plugins](htt
 
 ## 6. Verify on the actual laptop
 
-- Run the repository validator/tests; confirm all seventeen selected skills and five configured agents are discoverable from a fresh Codex session, with no duplicate names or load errors.
+- Run the repository validator/tests; confirm all twenty selected skills and six configured agents are discoverable from a fresh Codex session, with no duplicate names or load errors.
 - Check that the active global guide resolves the three guidance files on that laptop. Verify all guidance references after adapting paths.
 - Ask an ordinary literature/design/debugging question and verify the intended skill can be read. Explicit invocation can confirm availability, but does not prove reliable automatic routing.
 - For knowledge-map work, use an authorized disposable/example project and verify source links, correct wiki layout and preservation of existing handoffs. Do not ingest a real project merely as an installation test.

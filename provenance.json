@@ -223,6 +223,27 @@
       "destination": "skills/hypothesis-generation/references/ml-ablation-design.md",
       "authorship": "Original project reference",
       "design_sources": "review/research-workflow.md"
+    },
+    {
+      "destination": "skills/deep-research-review",
+      "authorship": "Original project instructions; no ARS text or executable copied",
+      "design_sources": "review/2026-12-03-ars-research-workflows.md"
+    },
+    {
+      "destination": "skills/study-submission-readiness",
+      "authorship": "Original project instructions; no ARS text or executable copied",
+      "design_sources": "review/2026-12-03-ars-research-workflows.md"
+    },
+    {
+      "destination": "agents/research-methods-reviewer.toml",
+      "authorship": "Original project instructions; no ARS text or executable copied",
+      "design_sources": "review/2026-12-03-ars-research-workflows.md"
+    },
+    {
+      "destination": "skills/experiment-analysis",
+      "authorship": "Original project procedure, with portable repository ownership guidance",
+      "source_revision": "30c712c",
+      "design_sources": "review/2026-12-03-ars-research-workflows.md"
     }
   ],
   "maintenance_updates": [

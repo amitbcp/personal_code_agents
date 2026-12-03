@@ -26,6 +26,9 @@ Check the effective profile's available skills and agents. Read the narrowest ma
 | Work | Skill |
 | --- | --- |
 | Wiki/OKF knowledge upkeep | `research-knowledge-map` |
+| Substantial deep research or novelty review, on explicit request | `$deep-research-review` |
+| Study design or submission readiness, on explicit request | `$study-submission-readiness` |
+| Paired outcomes, error traces and metric validity | `experiment-analysis` |
 | Literature synthesis; understanding one paper | `literature-survey`; `paper-reading` |
 | Hypotheses and ablations; manuscript/rebuttal | `hypothesis-generation`; `ml-paper-writing` |
 | Retrieval/reranker training; notebooks | `train-sentence-transformers`; `jupyter-notebook` |
@@ -37,6 +40,7 @@ Check the effective profile's available skills and agents. Read the narrowest ma
 | Structural code/document lookup, if separately installed | `codebase-memory` |
 
 - Delegate ingestion to `data-engineer`, evaluations to `eval-engineer`, profiling to `performance-engineer`, literature research to `scientific-literature-researcher`, and correctness/regression work to `reviewer` when those profiles are available.
+- Assign scientific design, inference, or novelty challenges to `research-methods-reviewer` when independent review would change a decision.
 - Built-in workers, exploration agents and separately managed CBM profiles remain usable. A routing entry is neither installation proof nor permission to launch experiments, rebuild indexes or publish results.
 
 ## Code and document retrieval
