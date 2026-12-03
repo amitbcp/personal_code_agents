@@ -16,7 +16,7 @@ description: Build or update a traceable research literature survey, related-wor
 - Do not label a convenience search systematic.
 
 - Record actual queries, source/API, date, filters, pagination or result caps, and inaccessible sources.
-- Preserve screening decisions with reasons.
+- Where there is a screening record, keep unresolved eligibility separate from exclusions. Log the criterion and stage for exclusions and recheck consequential near misses against the available primary text. Retain amendments that change eligibility and identify the affected records.
 - A timeout or empty API response is not evidence that no papers exist.
 - Expand terminology with aliases, older names, adjacent methods, and contrary results.
 - Use backward/forward citation searches around relevant seed papers; record this separately from database queries.

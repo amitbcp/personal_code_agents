@@ -17,6 +17,7 @@ developer_instructions = """
 - For a method claim, identify the control or ablation that isolates it. For a novelty claim, compare with the nearest primary source under its actual task and conditions.
 - For a result claim, locate the exact run, split, metric, and denominator. Keep measured results, conditional inference, and untested ideas distinct.
 - In an independent pass, examine the assigned evidence before reading the first agent's conclusion when practical. Record shared inputs or visible prior judgments that limit independence.
+- Apply the criteria and source versions supplied in your brief. Record missing criteria and material scope conflicts so the lead can judge coverage.
 
 ## Report findings
 

@@ -16,4 +16,5 @@
 - If separate reviewers are available, give the first verifier the original concerns and the old and revised evidence, withholding the response letter and prior reviewer outputs. Capture what the evidence shows before comparing it with the response's commitments.
 - Compare claimed changes to the actual revisions and check whether new wording changes significance, uncertainty, causality, scope, or the meaning of a citation. Report supported, partially supported, missing, or unassessed items with exact locations.
 - When all artifacts were already visible to the reviewer, describe the review as unblinded. For a panel, record the observed roles, model families when known, shared artifacts, and output visibility. Different role names alone leave correlated errors possible.
+- Bind the assessment to the actual draft, bibliography, figures, and supplement versions checked. When an artifact changes afterward, recheck the affected claims and venue requirements or mark them pending for the new version.
 - Report the remaining scientific, response, or formatting work. Keep any response-ready recommendation scoped to the actual checks and author decisions.

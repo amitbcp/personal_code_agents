@@ -33,6 +33,7 @@ Use only the stages that serve the request. Start from the project's protocol, r
 - Include the baseline, split, unit, denominator, budget, and uncertainty where material. Distinguish observations from interpretations, causal claims, generalizations, or novelty judgments.
 - Check agreement across abstract, main text, figures, captions, appendix, and bibliography. When revisions are in scope, compare changes in numbers, units, citation placement, qualifiers, and protected technical terms. Explain deliberate changes and distinguish token changes from changes in meaning.
 - For a specified venue, use its current official instructions for the exact year, track, and stage. Record the source, date, and checked items such as anonymity, template, limits, disclosures, and supplements. Mark venue readiness unassessed when the target is missing.
+- For an explicitly requested mock review or review panel, use [manuscript review](references/manuscript-review.md) to scope coverage and reconcile evidence-backed findings.
 
 | Draft claim and location | Run, output, or source locator | What the evidence supports | Gap or next action |
 | --- | --- | --- | --- |

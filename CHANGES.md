@@ -85,3 +85,5 @@ Added eight source-attributed Codex skills, with pinned upstream baselines and p
 - Add explicit-only `deep-research-review` and `study-submission-readiness` skills and a native `research-methods-reviewer` profile.
 - Extend the existing research, paper, and wiki guidance with source verification, full-paper notes, and revision checks. Include the existing experiment-analysis skill with portable access guidance.
 - Reference the intact upstream ARS screening workflow at a fixed revision. See the [team workflow guide](docs/team-research-workflows.md) and [adoption review](review/2026-12-03-ars-research-workflows.md).
+
+The six-workflow audit extends that update with search calibration, versioned research handoffs, citation and review safeguards, and explicit distinctions between static evidence checks, rescoring, and reruns. The [adoption review](review/2026-12-03-ars-research-workflows.md) records Codex and Claude source coverage and the remaining boundaries.
