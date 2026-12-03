@@ -11,7 +11,7 @@ Install the complete skill folders, including `agents/openai.yaml`, to preserve 
 
 ## Delegate and resume across stages
 
-- Give each worker the exact claim or task, source or artifact version, criteria to apply, and where to put findings. The brief should work without access to the lead's chat. Withhold peer findings and the response letter from an independent evidence reviewer when practical.
+- Give each worker the exact claim or task, source or artifact version, criteria to apply, and where to put findings. The brief should work without access to the lead's chat. For a blinded pass, use fresh context, such as `fork_turns="none"` where supported. Supply only the brief and relevant evidence. Withhold peer findings and the response letter from that context. If the runtime inherits prior conclusions or visibility is uncertain, report the pass as unblinded or isolation unverified, as applicable.
 - When a decision or stage depends on earlier work, put the reviewed artifact versions, completed checks and their limits, pending decision, and next authorized step in the existing project record. On resume, check those versions and repeat only checks affected by changes.
 
 ## Intact upstream workflow, when needed

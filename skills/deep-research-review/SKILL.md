@@ -24,7 +24,7 @@ Use this workflow for a consequential research question or novelty claim. For ro
 
 ## Verify and challenge
 
-- Select claims whose reversal would affect the research decision. Give a separate literature verifier the claim, cited version, and required evidence. Ask for a source verdict before showing the original analysis when feasible.
+- Select claims whose reversal would affect the research decision. Give a separate literature verifier the claim, cited version, and required evidence. For a blinded verdict, use a fresh worker without inherited chat history or visible prior analyses. Record the verdict before sharing other conclusions. If that isolation is unavailable or unverified, disclose the limitation.
 - Have the verifier check identity and claim support separately. Record the exact passage, table, or figure, the conditions it covers, and whether the claim is supported, qualified, contradicted, or unresolved.
 - For a material novelty or scientific claim, ask `research-methods-reviewer` to challenge the closest comparator, evaluation contract, confounds, or alternative interpretation. Separate author-reported weaknesses from reviewer inference. Link supported objections to a test or narrower claim.
 - Use the active profile's model policy. If delegation is unavailable, do the checks sequentially, disclose that the same agent performed them, and preserve material uncertainty. Independent passes can share model limitations.
